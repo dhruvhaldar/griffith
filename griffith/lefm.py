@@ -59,7 +59,11 @@ class StressIntensityFactor:
         elif np.isscalar(stress):
              val = k_ic / (geometry_factor * stress)
              return _INV_NP_PI * (val * val)
-        else:
+        elif np.isscalar(k_ic):
              # ⚡ Bolt Optimization: Explicitly wrap the scalar division in the numerator to avoid chained array broadcasting overhead
              val = (k_ic / geometry_factor) / stress
+             return _INV_NP_PI * (val * val)
+        else:
+             # Fallback to standard evaluation for array numerators to avoid de-optimizing the broadcast path
+             val = k_ic / (geometry_factor * stress)
              return _INV_NP_PI * (val * val)
