@@ -48,3 +48,7 @@
 ## 2026-06-06 - Input Border Color Contrast
 **Learning:** Default light gray borders for inputs (like `#ccc`) and empty states (like `#bdc3c7`) often fail the WCAG 3.0:1 contrast ratio required for UI components. A darker gray like `#767676` is necessary for accessibility.
 **Action:** Always verify the contrast ratio of UI component boundaries against their background. Ensure borders and hover states (`#4b4b4b`) meet at least 3.0:1 contrast for accessibility.
+
+## 2024-07-05 - Custom Select Dropdown Styling
+**Learning:** Native `<select>` elements render inconsistently across operating systems and browsers, which breaks the cohesive visual design of the application's forms and looks outdated.
+**Action:** Always apply `appearance: none` and use a data-URI SVG background image to provide a consistent, branded dropdown chevron, while preserving native mobile interaction and accessibility.

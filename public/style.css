@@ -472,9 +472,17 @@ select:hover:not(:disabled) {
     border-color: #4b4b4b;
 }
 
-/* Palette: Select Pointer Cursor */
+/* Palette: Select Pointer Cursor and Custom Dropdown Arrow */
 select {
     cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%23333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>');
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px;
+    padding-right: 2.5rem;
 }
 
 /* Palette: Prevent Mobile Tap Highlight on Interactive Elements */
